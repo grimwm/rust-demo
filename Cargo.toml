@@ -1,0 +1,3 @@
+[workspace]
+members = ["hello/single", "hello/multi", "guess"]
+resolver = "3"
