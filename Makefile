@@ -1,10 +1,13 @@
 .PHONY: build clean test
 
 build:
-	make -C hello build
+	cargo build
+
+release:
+	cargo build --release
 
 clean:
-	make -C hello clean
+	cargo clean
 
 test:
-	make -C hello test
+	cargo test
